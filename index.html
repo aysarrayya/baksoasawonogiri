@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakso Asa Wonogiri — Hangatnya Bakso Asli Wonogiri</title>
+  <meta
+    name="description"
+    content="Bakso Asa Wonogiri: UMKM bakso daging sapi asli resep keluarga Wonogiri dengan kaldu gurih 8 jam, bakso urat, keju, telor, dan mercon. Pesan langsung lewat WhatsApp atau kunjungi warung kami."
+  />
+
+  <!-- Favicon matching the Bakso Asa logo -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FF7A1A'/%3E%3Cstop offset='100%25' stop-color='%23C92A1D'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='url(%23g)'/%3E%3Cpath d='M18 32c0 8.5 6.3 14 14 14s14-5.5 14-14H18z' fill='%23FAF6EE'/%3E%3Ccircle cx='26' cy='29' r='4' fill='%238C4A27'/%3E%3Ccircle cx='33' cy='27' r='4.5' fill='%237A3E1F'/%3E%3Ccircle cx='39' cy='30' r='3.8' fill='%238C4A27'/%3E%3Cpath d='M25 19c-1.5-2.5 1.5-4.5 0-7M32 18c-1.5-2.5 1.5-4.5 0-7M39 19c-1.5-2.5 1.5-4.5 0-7' stroke='%23FAF6EE' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Fraunces (editorial serif) & Plus Jakarta Sans (clean sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Minimal Editorial Top Navigation (Sweetgreen-inspired 3-column bar) -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#menu">Menu</a>
+        <a href="#kisah-kami">Kisah Kami</a>
+        <a href="#lokasi-pesan">Lokasi</a>
+        <a href="#testimoni">Testimoni</a>
+      </nav>
+
+      <a href="#beranda" class="brand-logo" aria-label="Beranda Bakso Asa Wonogiri">
+        <svg class="logo-emblem" viewBox="0 0 88 88" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="asaCircleGrad" x1="12%" y1="10%" x2="88%" y2="90%">
+              <stop offset="0%" stop-color="#FF8A1F" />
+              <stop offset="52%" stop-color="#F2521D" />
+              <stop offset="100%" stop-color="#C9211B" />
+            </linearGradient>
+            <linearGradient id="asaGoldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F7C95B" />
+              <stop offset="100%" stop-color="#E69A28" />
+            </linearGradient>
+          </defs>
+          <circle cx="44" cy="44" r="41" fill="url(#asaCircleGrad)" />
+          <circle cx="44" cy="44" r="38.5" fill="none" stroke="url(#asaGoldRim)" stroke-width="1.6" opacity="0.65" />
+          <path d="M33 25c-2.2-3.2 2.2-5.8 0-9" fill="none" stroke="#FFF9EE" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+          <path d="M44 23c-2.2-3.6 2.2-6.5 0-10" fill="none" stroke="#FFF9EE" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M55 25c-2.2-3.2 2.2-5.8 0-9" fill="none" stroke="#FFF9EE" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+          <circle cx="35" cy="39" r="6" fill="#7D3E20" stroke="#FFF8EC" stroke-width="1.4" />
+          <circle cx="45" cy="36.5" r="6.8" fill="#6B3218" stroke="#FFF8EC" stroke-width="1.4" />
+          <circle cx="54" cy="39.5" r="5.6" fill="#7D3E20" stroke="#FFF8EC" stroke-width="1.4" />
+          <path d="M23 41h42c-1.2 12-9.2 18.5-21 18.5S24.2 53 23 41z" fill="#FFF9EE" />
+          <path d="M25.5 44h37" stroke="#E8C68E" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M14 52c2.5 5 6.8 9.2 13.5 11.4 3.4 1.1 7.2 1.6 10.5 1.3 1.4-.1 2.2-1.2 2-2.4-.2-1.2-1.3-2-2.8-2.1-4.8-.3-9.5-2.2-13.2-5.8-1.8-1.7-3.6-4.1-5.8-4.5-2.1-.4-4.7 0-4.2 2.1z" fill="#FFE0BE" />
+          <path d="M74 52c-2.5 5-6.8 9.2-13.5 11.4-3.4 1.1-7.2 1.6-10.5 1.3-1.4-.1-2.2-1.2-2-2.4.2-1.2 1.3-2 2.8-2.1 4.8-.3 9.5-2.2 13.2-5.8 1.8-1.7 3.6-4.1 5.8-4.5 2.1-.4 4.7 0 4.2 2.1z" fill="#FFE0BE" />
+        </svg>
+        <div class="brand-wordmark">
+          <span class="brand-name">Bakso Asa</span>
+          <span class="brand-tagline">Asli Wonogiri</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="cart-trigger"
+          id="cart-trigger"
+          aria-label="Buka keranjang pesanan"
+        >
+          <span>Pesanan</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <a
+          href="https://wa.me/6285782208290"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary nav-cta"
+        >Pesan Sekarang</a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#menu">Menu</a>
+      <a href="#kisah-kami">Kisah Kami</a>
+      <a href="#lokasi-pesan">Lokasi</a>
+      <a href="#testimoni">Testimoni</a>
+      <a
+        href="https://wa.me/6285782208290"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary mobile-nav-cta"
+      >Pesan Sekarang</a>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="hero-media">
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso_Indonesian_Meatball_Soup_from_Solo.jpg?width=1400"
+          onerror="this.onerror=null;this.src='assets/hero-bakso.svg';"
+          alt="Semangkuk Bakso Asa Asli Wonogiri hangat dengan bakso urat, mie kuning, sawi hijau, dan bawang goreng"
+          class="hero-img"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <h1>Hangatnya semangkuk bakso rumahan, jujur dari Wonogiri.</h1>
+          <p class="hero-lead">
+            Dibuat setiap pagi dari daging sapi segar giling kasar, dipadu kaldu tulang sumsum
+            yang dimasak perlahan selama delapan jam. Gurih alami, kenyal pas, bikin kangen pulang.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/6285782208290"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              Pesan Sekarang
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#menu" class="btn btn-ghost-light btn-lg">Lihat Menu</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>100% Sapi Segar</strong>
+              <span>Tanpa pengawet &amp; boraks</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <strong>Kaldu 8 Jam</strong>
+              <span>Gurih kaldu tulang asli</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <strong>Mulai Rp 7.000</strong>
+              <span>Paket pelajar hingga komplit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MENU SECTION (Sweetgreen Soft Sand Cards + Clean Canvas Metadata) -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="menu-top-bar">
+          <div>
+            <h2>Menu Bakso Asa</h2>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="menu-filters" role="tablist" aria-label="Kategori menu">
+            <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">
+              Semua Menu
+            </button>
+            <button type="button" class="filter-pill" data-filter="baso" role="tab" aria-selected="false">
+              Menu Baso ASA
+            </button>
+            <button type="button" class="filter-pill" data-filter="mie-ayam" role="tab" aria-selected="false">
+              Menu Mie Ayam ASA
+            </button>
+            <button type="button" class="filter-pill" data-filter="yamin" role="tab" aria-selected="false">
+              Menu Yamin Asa
+            </button>
+            <button type="button" class="filter-pill" data-filter="unjukan" role="tab" aria-selected="false">
+              Aneka Unjukan
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-groups" id="menu-groups">
+          <!-- GROUP 1: MENU BASO ASA -->
+          <div class="menu-group" data-category="baso">
+            <div class="menu-group-header">
+              <h3>Menu Baso ASA</h3>
+              <span>Kaldu sapi bening 8 jam</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso_Spesial_Urat.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-urat.svg';" alt="Baso Urat (Barat)" loading="lazy" />
+                  <span class="menu-badge badge-gold">Populer</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Baso Urat (Barat)</h4>
+                  <p>Bakso urat sapi bertekstur kenyal khas Wonogiri dengan kaldu hangat, mie, sawi, dan bawang goreng.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>13K</strong></div>
+                    <div><span>Varian</span><strong>Urat Sapi</strong></div>
+                    <button type="button" class="btn-add" data-id="baso-urat" data-name="Baso Urat (Barat)" data-price="13000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-baso-keju.svg';" alt="Baso Keju (Baju)" loading="lazy" />
+                  <span class="menu-badge badge-warm">Lumer</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Baso Keju (Baju)</h4>
+                  <p>Bakso daging sapi lembut berisi keju gurih yang meleleh hangat di dalam kuah kaldu bening.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Isian</span><strong>Keju Lumer</strong></div>
+                    <button type="button" class="btn-add" data-id="baso-keju" data-name="Baso Keju (Baju)" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso_Indonesien.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-telur.svg';" alt="Baso Telor (Baslor)" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Baso Telor (Baslor)</h4>
+                  <p>Bakso jumbo isi telur utuh yang mengenyangkan, lengkap dengan bakso halus kecil dan pelengkap kuah.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Isian</span><strong>Telor Utuh</strong></div>
+                    <button type="button" class="btn-add" data-id="baso-telor" data-name="Baso Telor (Baslor)" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso_urat_asli_solo.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-mercon.svg';" alt="Baso Mercon (Bascon)" loading="lazy" />
+                  <span class="menu-badge badge-red">Pedas</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Baso Mercon (Bascon)</h4>
+                  <p>Bakso isi sambal cabai rawit merah ulek yang pedasnya segar, cocok untuk pencinta rasa pedas mantap.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Level</span><strong>Rawit Asli</strong></div>
+                    <button type="button" class="btn-add" data-id="baso-mercon" data-name="Baso Mercon (Bascon)" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-komplit.svg';" alt="Baso Kecil (Bocil)" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Baso Kecil (Bocil)</h4>
+                  <p>Porsi klasik bakso sapi halus ukuran kecil yang kenyal dengan mie, bihun, sawi hijau, dan kuah kaldu.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>11K</strong></div>
+                    <div><span>Porsi</span><strong>Klasik</strong></div>
+                    <button type="button" class="btn-add" data-id="baso-kecil" data-name="Baso Kecil (Bocil)" data-price="11000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso_Indonesian_Meatball_Soup_from_Solo.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-komplit.svg';" alt="Baso Paket Pelajar" loading="lazy" />
+                  <span class="menu-badge badge-gold">Hemat</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Baso Paket Pelajar</h4>
+                  <p>Semangkuk hangat bakso sapi asli dengan harga bersahabat untuk pelajar dan santap ringan harian.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>7K</strong></div>
+                    <div><span>Paket</span><strong>Pelajar</strong></div>
+                    <button type="button" class="btn-add" data-id="baso-pelajar" data-name="Baso Paket Pelajar" data-price="7000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- GROUP 2: MENU MIE AYAM ASA -->
+          <div class="menu-group" data-category="mie-ayam">
+            <div class="menu-group-header">
+              <h3>Menu Mie Ayam ASA</h3>
+              <span>Semur ayam rempah khas Wonogiri</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mie_Ayam_Bakso_Ceker.JPG?width=800" onerror="this.onerror=null;this.src='assets/menu-mie-ayam.svg';" alt="Mie Ayam Biasa (Mieasa)" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Ayam Biasa (Mieasa)</h4>
+                  <p>Mie telur gurih dengan topping ayam kecap bumbu rempah Wonogiri, sawi rebus, dan kerupuk pangsit.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>11K</strong></div>
+                    <div><span>Varian</span><strong>Original</strong></div>
+                    <button type="button" class="btn-add" data-id="mieasa" data-name="Mie Ayam Biasa (Mieasa)" data-price="11000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mi_Ayam_Bakso_(1).jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-mie-ayam.svg';" alt="Mie Ayam Baso Kecil (Miacil)" loading="lazy" />
+                  <span class="menu-badge badge-warm">Populer</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Ayam Baso Kecil (Miacil)</h4>
+                  <p>Perpaduan pas Mie Ayam ASA dengan tambahan bakso kecil kenyal dalam kuah kaldu terpisah.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>13K</strong></div>
+                    <div><span>Topping</span><strong>Baso Kecil</strong></div>
+                    <button type="button" class="btn-add" data-id="miacil" data-name="Mie Ayam Baso Kecil (Miacil)" data-price="13000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakmi_bakso.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-urat.svg';" alt="Mie Ayam + Baso Urat" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Ayam + Baso Urat</h4>
+                  <p>Mie ayam hangat dipadukan satu buah baso urat bertekstur kenyal beserta kuah kaldu sapi.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Topping</span><strong>Baso Urat</strong></div>
+                    <button type="button" class="btn-add" data-id="mie-ayam-urat" data-name="Mie Ayam + Baso Urat" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bakso_Mie_Ayam_Indonesian_Meatball_and_Noodle_Soup.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-telur.svg';" alt="Mie Ayam + Baso Telor" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Ayam + Baso Telor</h4>
+                  <p>Mie ayam bumbu manis-gurih lengkap dengan satu baso isi telor utuh yang mengenyangkan.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Topping</span><strong>Baso Telor</strong></div>
+                    <button type="button" class="btn-add" data-id="mie-ayam-telor" data-name="Mie Ayam + Baso Telor" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mi_Ayam_Bakso_(1).jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-baso-keju.svg';" alt="Mie Ayam + Baso Keju" loading="lazy" />
+                  <span class="menu-badge badge-gold">Spesial</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Ayam + Baso Keju</h4>
+                  <p>Kombinasi favorit mie ayam Wonogiri ditemani baso daging sapi dengan isian keju lumer.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>16K</strong></div>
+                    <div><span>Topping</span><strong>Baso Keju</strong></div>
+                    <button type="button" class="btn-add" data-id="mie-ayam-keju" data-name="Mie Ayam + Baso Keju" data-price="16000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mie_Ayam_Bakso_Ceker.JPG?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-mercon.svg';" alt="Mie Ayam + Baso Mercon" loading="lazy" />
+                  <span class="menu-badge badge-red">Pedas</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Ayam + Baso Mercon</h4>
+                  <p>Gurih manisnya mie ayam bertemu ledakan pedas baso mercon cabai rawit ulek asli.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Topping</span><strong>Baso Mercon</strong></div>
+                    <button type="button" class="btn-add" data-id="mie-ayam-mercon" data-name="Mie Ayam + Baso Mercon" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- GROUP 3: MENU YAMIN ASA -->
+          <div class="menu-group" data-category="yamin">
+            <div class="menu-group-header">
+              <h3>Menu Yamin Asa</h3>
+              <span>Mie yamin kecap manis gurih</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mie_Yamien_Manis.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-yamin.svg';" alt="Mie Yamin Biasa (Mimin)" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Yamin Biasa (Mimin)</h4>
+                  <p>Mie yamin racikan kecap manis pilihan yang legit dan gurih, lengkap dengan ayam cincang &amp; sawi.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>11K</strong></div>
+                    <div><span>Varian</span><strong>Original</strong></div>
+                    <button type="button" class="btn-add" data-id="mimin" data-name="Mie Yamin Biasa (Mimin)" data-price="11000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mie_Yamin_Joyo,_Bandung.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-yamin.svg';" alt="Mie Yamin Baso Kecil (Mimincil)" loading="lazy" />
+                  <span class="menu-badge badge-warm">Populer</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Yamin Baso Kecil (Mimincil)</h4>
+                  <p>Mie yamin manis gurih ditemani bakso sapi kecil dalam mangkuk kuah kaldu hangat terpisah.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>13K</strong></div>
+                    <div><span>Topping</span><strong>Baso Kecil</strong></div>
+                    <button type="button" class="btn-add" data-id="mimincil" data-name="Mie Yamin Baso Kecil (Mimincil)" data-price="13000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mie_Yamin_Jalan_Gagak,_Bandung.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-urat.svg';" alt="Mie Yamin + Baso Urat" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Yamin + Baso Urat</h4>
+                  <p>Seporsi mie yamin legit dipadukan satu baso urat kenyal dan semangkuk kecil kuah kaldu sapi.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Topping</span><strong>Baso Urat</strong></div>
+                    <button type="button" class="btn-add" data-id="yamin-urat" data-name="Mie Yamin + Baso Urat" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yamin_Bandung.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-telur.svg';" alt="Mie Yamin + Baso Telor" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Yamin + Baso Telor</h4>
+                  <p>Mie yamin ayam kecap dengan tambahan satu baso isi telor utuh yang mengenyangkan.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Topping</span><strong>Baso Telor</strong></div>
+                    <button type="button" class="btn-add" data-id="yamin-telor" data-name="Mie Yamin + Baso Telor" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yamin_Cianjur.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-baso-keju.svg';" alt="Mie Yamin + Baso Keju" loading="lazy" />
+                  <span class="menu-badge badge-gold">Spesial</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Yamin + Baso Keju</h4>
+                  <p>Lezatnya mie yamin kecap bertemu gurih lumer baso isi keju dalam satu paket lengkap.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>16K</strong></div>
+                    <div><span>Topping</span><strong>Baso Keju</strong></div>
+                    <button type="button" class="btn-add" data-id="yamin-keju" data-name="Mie Yamin + Baso Keju" data-price="16000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mie_Yamin_Joyo,_Bandung.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-bakso-mercon.svg';" alt="Mie Yamin + Baso Mercon" loading="lazy" />
+                  <span class="menu-badge badge-red">Pedas</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Mie Yamin + Baso Mercon</h4>
+                  <p>Manis gurihnya mie yamin diseimbangkan pedas mantap dari baso mercon cabai rawit asli.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>15K</strong></div>
+                    <div><span>Topping</span><strong>Baso Mercon</strong></div>
+                    <button type="button" class="btn-add" data-id="yamin-mercon" data-name="Mie Yamin + Baso Mercon" data-price="15000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- GROUP 4: ANEKA UNJUKAN -->
+          <div class="menu-group" data-category="unjukan">
+            <div class="menu-group-header">
+              <h3>Aneka Unjukan</h3>
+              <span>Minuman segar &amp; hangat</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ES_TEH_MANIS.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-es-kampul.svg';" alt="Es atau Anget Teh Manis" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Es/Anget Teh Manis</h4>
+                  <p>Teh seduh wangi khas Jawa manis pas, tersedia dingin dengan es batu maupun hangat.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>3K</strong></div>
+                    <div><span>Sajian</span><strong>Es / Anget</strong></div>
+                    <button type="button" class="btn-add" data-id="teh-manis" data-name="Es/Anget Teh Manis" data-price="3000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Es_jeruk.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-es-kampul.svg';" alt="Es atau Anget Jeruk" loading="lazy" />
+                  <span class="menu-badge badge-warm">Segar</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Es/Anget Jeruk</h4>
+                  <p>Perasan jeruk segar manis-asam menyegarkan, pas dinikmati setelah menyantap bakso pedas.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>5K</strong></div>
+                    <div><span>Sajian</span><strong>Es / Anget</strong></div>
+                    <button type="button" class="btn-add" data-id="jeruk" data-name="Es/Anget Jeruk" data-price="5000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Teh_tawar_dalam_Gelas_Kaca.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-es-kampul.svg';" alt="Es Teh Tawar" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Es Teh Tawar</h4>
+                  <p>Teh seduhan segar tanpa gula dengan es batu dingin untuk melepas dahaga.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>1K</strong></div>
+                    <div><span>Sajian</span><strong>Dingin</strong></div>
+                    <button type="button" class="btn-add" data-id="es-teh-tawar" data-name="Es Teh Tawar" data-price="1000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glass_of_water_with_ice_cubes.JPG?width=800" onerror="this.onerror=null;this.src='assets/menu-es-kampul.svg';" alt="Air Es" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Air Es</h4>
+                  <p>Air minum dingin dengan es batu bersih dan menyegarkan.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>1K</strong></div>
+                    <div><span>Sajian</span><strong>Dingin</strong></div>
+                    <button type="button" class="btn-add" data-id="air-es" data-name="Air Es" data-price="1000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Javanese_Kopi_Tubruk.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-kopi-teh.svg';" alt="Kopi" loading="lazy" />
+                </div>
+                <div class="menu-card-body">
+                  <h4>Kopi</h4>
+                  <p>Seduhan kopi hangat mantap untuk teman santai sore atau penutup makan malam.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong>5K</strong></div>
+                    <div><span>Sajian</span><strong>Hangat / Es</strong></div>
+                    <button type="button" class="btn-add" data-id="kopi" data-name="Kopi" data-price="5000">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-media">
+                  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Teh_tawar_dalam_Gelas_Kaca.jpg?width=800" onerror="this.onerror=null;this.src='assets/menu-kopi-teh.svg';" alt="Air Bening dan Teh Tawar Gratis" loading="lazy" />
+                  <span class="menu-badge badge-gold">Gratis</span>
+                </div>
+                <div class="menu-card-body">
+                  <h4>Air Bening &amp; Teh Tawar</h4>
+                  <p>Air bening &amp; teh tawar hangat tersedia gratis tanpa biaya di warung sebagai keramahan kami.</p>
+                  <div class="menu-specs">
+                    <div><span>Harga</span><strong class="text-free">Gratis</strong></div>
+                    <div><span>Layanan</span><strong>Tanpa Biaya</strong></div>
+                    <button type="button" class="btn-add" data-id="air-teh-gratis" data-name="Air Bening & Teh Tawar" data-price="0">+ Tambah</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BRAND STORY / ABOUT SECTION -->
+    <section class="section story-section" id="kisah-kami">
+      <div class="container story-grid">
+        <div class="story-media-wrap">
+          <div class="story-photo-frame">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Tukang_Bakso.jpg?width=1000"
+              onerror="this.onerror=null;this.src='assets/story-wonogiri.svg';"
+              alt="Proses pembuatan adonan daging sapi segar dan kuah kaldu Bakso Asa Wonogiri"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="story-content">
+          <span class="micro-kicker">Kisah Kami • Asli Wonogiri</span>
+          <h2>Dari gerobak harapan di Wonogiri, kini menghangatkan meja tetangga.</h2>
+          <p>
+            <strong>Bakso Asa</strong> lahir dari keyakinan sederhana keluarga kami asal Wonogiri:
+            setiap mangkuk bakso yang disajikan harus membawa rasa tenang dan hangat seperti masakan rumah.
+          </p>
+          <p>
+            Daging sapi segar digiling setiap pagi dengan rasio tepung minimal agar rasa daging tetap dominan,
+            sementara tulang sumsum direbus perlahan selama delapan jam bersama bawang putih goreng, pala,
+            dan merica utuh.
+          </p>
+
+          <div class="craft-pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <strong>Daging Sapi Pilihan</strong>
+                <p>Diproses segar tiap pagi, tanpa pengawet, pengenyal sintetis, atau pewarna.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <strong>Kaldu Bening 8 Jam</strong>
+                <p>Ekstrak tulang sumsum &amp; tetelan sapi yang gurih alami hingga tetes terakhir.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <strong>Sambal Rawit Ulek Sendiri</strong>
+                <p>Cabai rawit merah kukus yang diulek segar, dipadu kecap manis pilihan Jawa.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LOCATION & ORDER SECTION -->
+    <section class="section order-section" id="lokasi-pesan">
+      <div class="container">
+        <div class="order-card">
+          <div class="order-info">
+            <span class="micro-kicker">Mampir atau Pesan dari Rumah</span>
+            <h2>Kunjungi Warung Kami atau Pesan Langsung.</h2>
+            <p class="order-lead">
+              Siap melayani makan di tempat yang bersih dan nyaman, bungkus bawa pulang,
+              hingga pemesanan langsung via WhatsApp.
+            </p>
+
+            <div class="address-box">
+              <div class="address-row">
+                <span class="addr-label">Alamat Warung</span>
+                <strong>Bakso Asa Wonogiri — Cek titik lokasi akurat via Google Maps</strong>
+              </div>
+              <div class="address-row">
+                <span class="addr-label">Jam Buka</span>
+                <strong>Senin – Minggu, 10.00 – 21.00 WIB</strong>
+              </div>
+              <div class="address-row">
+                <span class="addr-label">WhatsApp &amp; Katering</span>
+                <strong>+62 857-8220-8290 (Terima pesanan arisan &amp; hajatan)</strong>
+              </div>
+            </div>
+
+            <div class="map-preview" aria-label="Peta lokasi Warung Bakso Asa Wonogiri">
+              <iframe
+                class="map-embed"
+                title="Peta Lokasi Bakso Asa Wonogiri di Google Maps"
+                src="https://maps.google.com/maps?q=Bakso%20Asa%20Wonogiri&amp;ll=-6.21463,106.8975804&amp;z=17&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+              <a
+                href="https://www.google.com/maps/place/Bakso+Asa+Wonogiri/@-6.2146516,106.8978087,17.42z/data=!4m6!3m5!1s0x2e69f5576a0da7a1:0x820d92b8ae1f843e!8m2!3d-6.21463!4d106.8975804!16s%2Fg%2F11xycr7gcc?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-link"
+              >
+                Buka Petunjuk Arah di Google Maps →
+              </a>
+            </div>
+          </div>
+
+          <div class="order-channels">
+            <div class="channels-header">
+              <h3>Pesan Langsung dari Warung</h3>
+              <p>Pengantaran hangat dalam kemasan kuah terpisah agar bakso tetap kenyal.</p>
+            </div>
+
+            <div class="channel-list">
+              <a
+                href="https://wa.me/6285782208290"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-btn channel-wa"
+              >
+                <span class="channel-icon" aria-hidden="true">WA</span>
+                <span class="channel-text">
+                  <strong>Chat Langsung via WhatsApp</strong>
+                </span>
+                <span class="channel-arrow" aria-hidden="true">→</span>
+              </a>
+
+              <button type="button" class="channel-btn channel-cart" id="open-cart-from-order">
+                <span class="channel-icon" aria-hidden="true">Menu</span>
+                <span class="channel-text">
+                  <strong>Susun Pesanan &amp; Kirim ke WhatsApp</strong>
+                  <small>Pilih varian bakso &amp; request kuah / sambal ekstra</small>
+                </span>
+                <span class="channel-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+
+            <div class="catering-note">
+              <span class="catering-badge">Info Hajatan &amp; Kantor</span>
+              <p>
+                Butuh 30–200 porsi untuk syukuran, rapat kantor, atau arisan? Hubungi kami minimal H-1
+                untuk harga khusus UMKM &amp; layanan antar lengkap dengan dandang hangat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TESTIMONIALS & GALLERY SECTION -->
+    <section class="section testimonials-section" id="testimoni">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="micro-kicker">Cerita Pelanggan</span>
+            <h2>Sudah jadi langganan hangat setiap akhir pekan.</h2>
+          </div>
+          <div class="carousel-controls" aria-label="Kontrol geser testimoni">
+            <button type="button" class="carousel-btn" id="prev-review" aria-label="Testimoni sebelumnya">←</button>
+            <button type="button" class="carousel-btn" id="next-review" aria-label="Testimoni berikutnya">→</button>
+          </div>
+        </div>
+
+        <div class="testimonials-track" id="testimonials-track">
+          <article class="review-card">
+            <div class="review-stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <blockquote>
+              “Suer deh mie ayam Dan baso nya mantap. Baso nya daging sapi asli, nampol abis,
+              bikin ketagihan, beda sama baso mie ayam yang lain, harga nya murah gag nguras kantong..
+              Porsinya banyak bikin kenyang lagi.. Pokoknya semua harus coba deh”
+            </blockquote>
+            <div class="reviewer">
+              <div class="avatar">IM</div>
+              <div>
+                <strong>Inka Murti Lestari</strong>
+                <span>Mie Ayam &amp; Baso Urat (Barat)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <blockquote>
+              “Kalau lagi hujan atau lembur, pasti pesen Baso Mercon (Bascon) lewat WhatsApp.
+              Kuahnya dipisah rapi jadi pas nyampe rumah masih panas ngebul dan pedasnya bikin melek!”
+            </blockquote>
+            <div class="reviewer">
+              <div class="avatar">AS</div>
+              <div>
+                <strong>Aqyra Syadith Iswara</strong>
+                <span>Baso Mercon (Bascon)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <blockquote>
+              “Anak-anak suka banget sama Baso Keju (Baju) dan Mie Ayam ASA-nya. Tempatnya bersih,
+              pelayanannya ramah banget berasa kayak mampir ke rumah saudara sendiri.”
+            </blockquote>
+            <div class="reviewer">
+              <div class="avatar">DA</div>
+              <div>
+                <strong>Dziaulhaq Azizi</strong>
+                <span>Baso Keju (Baju) &amp; Mie Ayam ASA</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <blockquote>
+              “Kemarin pesan 50 porsi untuk acara syukuran kantor via WhatsApp, datang tepat waktu,
+              baksonya mantap dan semua tamu nambah. Recommended banget!”
+            </blockquote>
+            <div class="reviewer">
+              <div class="avatar">AH</div>
+              <div>
+                <strong>Arif Hidayat</strong>
+                <span>Katering 50 Porsi</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#beranda" class="brand-logo footer-logo">
+          <svg class="logo-emblem" viewBox="0 0 88 88" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="asaCircleGradFooter" x1="12%" y1="10%" x2="88%" y2="90%">
+                <stop offset="0%" stop-color="#FF8A1F" />
+                <stop offset="52%" stop-color="#F2521D" />
+                <stop offset="100%" stop-color="#C9211B" />
+              </linearGradient>
+            </defs>
+            <circle cx="44" cy="44" r="41" fill="url(#asaCircleGradFooter)" />
+            <path d="M33 25c-2.2-3.2 2.2-5.8 0-9M44 23c-2.2-3.6 2.2-6.5 0-10M55 25c-2.2-3.2 2.2-5.8 0-9" fill="none" stroke="#FFF9EE" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="35" cy="39" r="6" fill="#7D3E20" stroke="#FFF8EC" stroke-width="1.4" />
+            <circle cx="45" cy="36.5" r="6.8" fill="#6B3218" stroke="#FFF8EC" stroke-width="1.4" />
+            <circle cx="54" cy="39.5" r="5.6" fill="#7D3E20" stroke="#FFF8EC" stroke-width="1.4" />
+            <path d="M23 41h42c-1.2 12-9.2 18.5-21 18.5S24.2 53 23 41z" fill="#FFF9EE" />
+            <path d="M14 52c2.5 5 6.8 9.2 13.5 11.4 3.4 1.1 7.2 1.6 10.5 1.3 1.4-.1 2.2-1.2 2-2.4-.2-1.2-1.3-2-2.8-2.1-4.8-.3-9.5-2.2-13.2-5.8-1.8-1.7-3.6-4.1-5.8-4.5-2.1-.4-4.7 0-4.2 2.1z" fill="#FFE0BE" />
+            <path d="M74 52c-2.5 5-6.8 9.2-13.5 11.4-3.4 1.1-7.2 1.6-10.5 1.3-1.4-.1-2.2-1.2-2-2.4.2-1.2 1.3-2 2.8-2.1 4.8-.3 9.5-2.2 13.2-5.8 1.8-1.7 3.6-4.1 5.8-4.5 2.1-.4 4.7 0 4.2 2.1z" fill="#FFE0BE" />
+          </svg>
+          <div class="brand-wordmark">
+            <span class="brand-name">Bakso Asa</span>
+            <span class="brand-tagline">Asli Wonogiri</span>
+          </div>
+        </a>
+        <p class="footer-desc">
+          UMKM kuliner lokal yang menjaga kehangatan resep bakso sapi Wonogiri — bersih,
+          halal, dan selalu dibuat dengan hati.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Jam Operasional</h4>
+        <ul>
+          <li>Senin – Jumat: 10.00 – 21.00 WIB</li>
+          <li>Sabtu – Minggu: 09.30 – 21.30 WIB</li>
+          <li>Pemesanan Katering: Setiap Hari</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak &amp; Lokasi</h4>
+        <ul>
+          <li><a href="https://www.google.com/maps/place/Bakso+Asa+Wonogiri/@-6.2146516,106.8978087,17.42z/data=!4m6!3m5!1s0x2e69f5576a0da7a1:0x820d92b8ae1f843e!8m2!3d-6.21463!4d106.8975804!16s%2Fg%2F11xycr7gcc?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Peta Google Maps Warung</a></li>
+          <li><a href="tel:+6285782208290">+62 857-8220-8290</a></li>
+          <li><a href="mailto:halo@baksoasawonogiri.id">halo@baksoasawonogiri.id</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ikuti Kami</h4>
+        <div class="social-links">
+          <a href="https://www.instagram.com/baksoasa/" target="_blank" rel="noopener noreferrer">Instagram @baksoasa</a>
+          <a href="https://www.tiktok.com/@munika453?_r=1" target="_blank" rel="noopener noreferrer">TikTok @munika453</a>
+          <a href="https://wa.me/6285782208290" target="_blank" rel="noopener noreferrer">WhatsApp Warung</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Bakso Asa Wonogiri. Bangga Produk UMKM Indonesia.</p>
+      <p>Dibuat hangat dengan resep keluarga asli Wonogiri.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-over Order Drawer (WhatsApp Quick Order) -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Ringkasan Pesanan" hidden>
+    <div class="cart-header">
+      <div>
+        <h3>Daftar Pesananmu</h3>
+        <p>Kirim langsung ke WhatsApp warung kami</p>
+      </div>
+      <button type="button" class="close-drawer" id="close-drawer" aria-label="Tutup keranjang">✕</button>
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-footer">
+      <label class="note-label" for="order-notes">Catatan Tambahan (Opsional)</label>
+      <input
+        type="text"
+        id="order-notes"
+        class="note-input"
+        placeholder="Misal: tidak pakai seledri, sambal pisah, kuah banyak"
+      />
+
+      <div class="cart-total-row">
+        <span>Estimasi Total</span>
+        <strong id="cart-total">Rp 0</strong>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-full" id="send-wa-order">
+        Kirim Pesanan via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="script.js"></script>
+</body>
+</html>

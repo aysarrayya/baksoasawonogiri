@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Baso Keju (Baju)">
+  <defs>
+    <linearGradient id="bgKeju" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F1E3" />
+      <stop offset="100%" stop-color="#EAD9BE" />
+    </linearGradient>
+    <radialGradient id="brothKeju" cx="50%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#ECB662" />
+      <stop offset="72%" stop-color="#C77E29" />
+      <stop offset="100%" stop-color="#8A4C14" />
+    </radialGradient>
+    <radialGradient id="ballKeju" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#AE7251" />
+      <stop offset="68%" stop-color="#7C4326" />
+      <stop offset="100%" stop-color="#4A2210" />
+    </radialGradient>
+    <filter id="shadowKeju" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3E2514" flood-opacity="0.22" />
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgKeju)" />
+  <g transform="translate(300, 310)" filter="url(#shadowKeju)">
+    <circle cx="0" cy="0" r="222" fill="#FFFDF8" stroke="#E5D5BE" stroke-width="5" />
+    <circle cx="0" cy="0" r="196" fill="url(#brothKeju)" />
+    <path d="M-135 55 C-55 105, 65 105, 145 45" stroke="#F4C752" stroke-width="8" fill="none" stroke-linecap="round" />
+    <path d="M-125 -75 C-45 -115, 65 -110, 130 -65" stroke="#FFF6E5" stroke-width="3.5" fill="none" stroke-linecap="round" />
+    <path d="M-148 -15 C-170 -50, -135 -95, -95 -75 C-75 -65, -95 -20, -125 -12 Z" fill="#4E9140" />
+
+    <!-- Halved Baso Keju with warm melted golden cheddar inside -->
+    <g transform="translate(-10, -14)">
+      <circle cx="0" cy="0" r="78" fill="url(#ballKeju)" />
+      <!-- Cut face showing melted cheese core -->
+      <path d="M-46 -22 C-20 -48, 28 -46, 48 -18 C54 18, 26 48, -14 48 C-46 42, -56 8, -46 -22 Z" fill="#B88366" />
+      <path d="M-30 -16 C-12 -34, 20 -32, 32 -12 C38 14, 18 34, -8 34 C-30 30, -38 6, -30 -16 Z" fill="#FFD147" />
+      <path d="M-16 -8 C-6 -20, 12 -18, 18 -6 C20 8, 8 18, -6 18 C-18 16, -20 2, -16 -8 Z" fill="#FFE787" />
+      <!-- Cheese drip -->
+      <path d="M4 26 Q10 46 2 58 Q-8 48 -6 28 Z" fill="#FFD147" />
+    </g>
+
+    <circle cx="-102" cy="52" r="32" fill="url(#ballKeju)" />
+    <circle cx="96" cy="48" r="33" fill="url(#ballKeju)" />
+    <circle cx="2" cy="-115" r="29" fill="url(#ballKeju)" />
+    <circle cx="-22" cy="-86" r="5" fill="#6BB54E" />
+    <circle cx="46" cy="76" r="4.5" fill="#5FA843" />
+    <ellipse cx="14" cy="74" rx="7" ry="3" fill="#D98B32" />
+  </g>
+</svg>

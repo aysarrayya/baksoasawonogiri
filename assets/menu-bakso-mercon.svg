@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Bakso Mercon Asa">
+  <defs>
+    <linearGradient id="bgMercon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8EDE4" />
+      <stop offset="100%" stop-color="#ECD4C5" />
+    </linearGradient>
+    <radialGradient id="brothMercon" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#E65D24" />
+      <stop offset="68%" stop-color="#C82F1B" />
+      <stop offset="100%" stop-color="#7D180C" />
+    </radialGradient>
+    <radialGradient id="ballMercon" cx="38%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#B06B47" />
+      <stop offset="68%" stop-color="#7A3C21" />
+      <stop offset="100%" stop-color="#4A1E0E" />
+    </radialGradient>
+    <filter id="shadowMercon" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3E170A" flood-opacity="0.24" />
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgMercon)" />
+  <g transform="translate(300, 310)" filter="url(#shadowMercon)">
+    <circle cx="0" cy="0" r="222" fill="#FFFDF8" stroke="#E5D5BE" stroke-width="5" />
+    <circle cx="0" cy="0" r="196" fill="url(#brothMercon)" />
+
+    <!-- Chili oil droplets -->
+    <circle cx="-118" cy="-85" r="11" fill="#FF6E24" opacity="0.65" />
+    <circle cx="-135" cy="-58" r="6" fill="#FF8938" opacity="0.7" />
+    <circle cx="110" cy="78" r="12" fill="#FF6E24" opacity="0.6" />
+    <circle cx="132" cy="52" r="7" fill="#FF8938" opacity="0.65" />
+
+    <!-- Noodles -->
+    <path d="M-138 48 C-55 102, 55 98, 138 35" stroke="#F4C752" stroke-width="8" fill="none" stroke-linecap="round" />
+
+    <!-- Split Bakso Mercon bursting with red bird's eye chili sambal -->
+    <g transform="translate(-5, -18)">
+      <circle cx="0" cy="0" r="76" fill="url(#ballMercon)" />
+      <!-- Split crater filled with crushed red chili -->
+      <path d="M-44 -16 C-25 -36, 25 -36, 44 -12 C32 28, -32 28, -44 -16 Z" fill="#B81D13" />
+      <circle cx="-14" cy="-8" r="9" fill="#E6391F" />
+      <circle cx="8" cy="-4" r="10" fill="#D92314" />
+      <circle cx="-2" cy="8" r="8" fill="#F26419" />
+      <circle cx="18" cy="-14" r="6" fill="#FF8C24" />
+      <!-- Chili seeds -->
+      <ellipse cx="-8" cy="-12" rx="2.8" ry="1.8" fill="#FBE18D" />
+      <ellipse cx="12" cy="4" rx="2.8" ry="1.8" fill="#FBE18D" />
+      <ellipse cx="-18" cy="3" rx="2.5" ry="1.6" fill="#FBE18D" />
+    </g>
+
+    <!-- Whole Chili Peppers & Small Bakso -->
+    <circle cx="-102" cy="58" r="34" fill="url(#ballMercon)" />
+    <circle cx="100" cy="46" r="35" fill="url(#ballMercon)" />
+    <path d="M72 -98 C98 -112, 130 -92, 138 -62 C112 -68, 88 -82, 72 -98 Z" fill="#E32619" />
+    <path d="M72 -98 L58 -108" stroke="#4D8C3F" stroke-width="4" stroke-linecap="round" />
+    <path d="M-112 -74 C-92 -95, -58 -92, -45 -72 C-70 -65, -92 -66, -112 -74 Z" fill="#C92116" />
+
+    <circle cx="-42" cy="96" r="5" fill="#6BB54E" />
+    <circle cx="38" cy="108" r="5" fill="#5FA843" />
+  </g>
+</svg>

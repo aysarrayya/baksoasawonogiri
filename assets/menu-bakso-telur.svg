@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Bakso Isi Telur">
+  <defs>
+    <linearGradient id="bgTelur" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F0E4" />
+      <stop offset="100%" stop-color="#E7D8C2" />
+    </linearGradient>
+    <radialGradient id="brothTelur" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#ECB662" />
+      <stop offset="72%" stop-color="#C77E29" />
+      <stop offset="100%" stop-color="#8A4C14" />
+    </radialGradient>
+    <radialGradient id="meatShell" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#AE7251" />
+      <stop offset="70%" stop-color="#7D4428" />
+      <stop offset="100%" stop-color="#4B2311" />
+    </radialGradient>
+    <filter id="shadowTelur" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3E2514" flood-opacity="0.22" />
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgTelur)" />
+  <g transform="translate(300, 310)" filter="url(#shadowTelur)">
+    <circle cx="0" cy="0" r="222" fill="#FFFDF8" stroke="#E5D5BE" stroke-width="5" />
+    <circle cx="0" cy="0" r="196" fill="url(#brothTelur)" />
+
+    <path d="M-135 55 C-55 105, 65 105, 145 45" stroke="#F4C752" stroke-width="8" fill="none" stroke-linecap="round" />
+    <path d="M-125 -75 C-45 -115, 65 -110, 130 -65" stroke="#FFF6E5" stroke-width="3.5" fill="none" stroke-linecap="round" />
+    <path d="M-148 -15 C-170 -50, -135 -95, -95 -75 C-75 -65, -95 -20, -125 -12 Z" fill="#4E9140" />
+
+    <!-- Left Half of Bakso Telur -->
+    <g transform="translate(-52, -16) rotate(-12)">
+      <ellipse cx="0" cy="0" rx="64" ry="74" fill="url(#meatShell)" />
+      <ellipse cx="4" cy="0" rx="50" ry="60" fill="#B9876B" />
+      <ellipse cx="5" cy="0" rx="40" ry="49" fill="#FFFDF9" />
+      <circle cx="5" cy="4" r="23" fill="#F6B229" />
+      <circle cx="-2" cy="-3" r="6" fill="#FFD97D" opacity="0.7" />
+    </g>
+
+    <!-- Right Half of Bakso Telur -->
+    <g transform="translate(64, -10) rotate(14)">
+      <ellipse cx="0" cy="0" rx="62" ry="72" fill="url(#meatShell)" />
+      <ellipse cx="-4" cy="0" rx="48" ry="58" fill="#B9876B" />
+      <ellipse cx="-5" cy="0" rx="39" ry="47" fill="#FFFDF9" />
+      <circle cx="-5" cy="4" r="22" fill="#F4AA22" />
+    </g>
+
+    <!-- Small side meatballs -->
+    <circle cx="-90" cy="88" r="32" fill="url(#meatShell)" />
+    <circle cx="88" cy="86" r="33" fill="url(#meatShell)" />
+    <circle cx="2" cy="-115" r="30" fill="url(#meatShell)" />
+
+    <circle cx="-20" cy="-90" r="5" fill="#6BB54E" />
+    <circle cx="38" cy="76" r="4.5" fill="#5FA843" />
+    <ellipse cx="8" cy="65" rx="7" ry="3" fill="#D98B32" />
+  </g>
+</svg>

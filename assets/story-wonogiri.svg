@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pembuatan adonan daging sapi dan kuah kaldu Bakso Asa Wonogiri">
+  <defs>
+    <linearGradient id="kitchenBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6ECD9" />
+      <stop offset="100%" stop-color="#E5D1B3" />
+    </linearGradient>
+    <linearGradient id="steelPot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8A8D91" />
+      <stop offset="30%" stop-color="#D7DBDF" />
+      <stop offset="65%" stop-color="#A6AAAF" />
+      <stop offset="100%" stop-color="#696D72" />
+    </linearGradient>
+    <radialGradient id="potBroth" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F0BA63" />
+      <stop offset="70%" stop-color="#C87E2A" />
+      <stop offset="100%" stop-color="#8D4E13" />
+    </radialGradient>
+    <filter id="steamSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#kitchenBg)" />
+  <!-- Wooden Countertop -->
+  <path d="M0 360 L800 340 L800 600 L0 600 Z" fill="#8C5934" />
+  <path d="M0 360 L800 340" stroke="#6E4121" stroke-width="6" />
+
+  <!-- Stainless Dandang Pot -->
+  <g transform="translate(360, 345)">
+    <ellipse cx="0" cy="140" rx="185" ry="44" fill="#4A2B15" opacity="0.35" />
+    <path d="M-175 -55 L-165 130 C-165 162, 165 162, 165 130 L175 -55 Z" fill="url(#steelPot)" />
+    <ellipse cx="0" cy="-55" rx="176" ry="58" fill="#E6E9EC" stroke="#85898E" stroke-width="5" />
+    <ellipse cx="0" cy="-52" rx="158" ry="46" fill="url(#potBroth)" />
+
+    <!-- Simmering meatballs in pot -->
+    <circle cx="-65" cy="-58" r="21" fill="#7D4326" />
+    <circle cx="-18" cy="-42" r="24" fill="#6E381D" />
+    <circle cx="38" cy="-56" r="22" fill="#854B2E" />
+    <circle cx="88" cy="-44" r="19" fill="#733D22" />
+    <circle cx="15" cy="-70" r="18" fill="#8B5133" />
+
+    <!-- Pot handles -->
+    <path d="M-174 5 C-208 5, -208 42, -171 42" fill="none" stroke="#696D72" stroke-width="9" stroke-linecap="round" />
+    <path d="M174 5 C208 5, 208 42, 171 42" fill="none" stroke="#696D72" stroke-width="9" stroke-linecap="round" />
+  </g>
+
+  <!-- Wooden Ladle & Hand Shaping Meatball -->
+  <g transform="translate(390, 220)">
+    <path d="M85 -150 L-25 45" stroke="#B67A45" stroke-width="14" stroke-linecap="round" />
+    <ellipse cx="-32" cy="54" rx="28" ry="16" fill="#C78A52" stroke="#8C5629" stroke-width="2" />
+    <circle cx="-32" cy="48" r="17" fill="#9E5E3E" />
+  </g>
+
+  <!-- Fresh Spices & Herbs on Wooden Board (Foreground Right) -->
+  <g transform="translate(650, 480)">
+    <rect x="-105" y="-42" width="210" height="92" rx="16" fill="#B97B48" stroke="#8B562B" stroke-width="3" />
+    <!-- Garlic cloves -->
+    <ellipse cx="-55" cy="4" rx="18" ry="14" fill="#FAF2E4" />
+    <ellipse cx="-36" cy="14" rx="15" ry="12" fill="#F2E3CB" />
+    <!-- Shallots -->
+    <ellipse cx="10" cy="0" rx="16" ry="13" fill="#B34A5E" />
+    <ellipse cx="32" cy="12" rx="14" ry="11" fill="#9E3B4E" />
+    <!-- Fresh Scallions -->
+    <path d="M50 -18 L92 14" stroke="#4D8C3F" stroke-width="8" stroke-linecap="round" />
+    <path d="M44 -8 L86 24" stroke="#66A655" stroke-width="7" stroke-linecap="round" />
+  </g>
+
+  <!-- Rising Steam -->
+  <g filter="url(#steamSoft)" opacity="0.65" fill="none" stroke="#FFFDF9" stroke-linecap="round">
+    <path d="M290 260 C270 195, 325 145, 295 80" stroke-width="20" />
+    <path d="M365 250 C395 180, 345 125, 375 55" stroke-width="24" />
+    <path d="M445 265 C420 205, 470 155, 445 90" stroke-width="18" />
+  </g>
+</svg>
